@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Vibe Grid | FlipPlay</title>
+  <meta name="description" content="Cari anime berdasarkan judul atau pilih aura sesuai suasana hatimu di The Vibe Grid FlipPlay." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/output.css" />
+  <script src="./js/vibe-grid.js" defer></script>
+  <script type="module" src="./js/nav.js"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="sticky top-0 z-50 border-b border-night/10 bg-paper/90 backdrop-blur"></header>
+
+  <main class="mx-auto max-w-5xl px-4 py-10 sm:px-5 md:py-14">
+
+    <!-- Judul halaman -->
+    <section aria-labelledby="judul-halaman">
+      <h1 id="judul-halaman" class="font-display text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">The Vibe Grid</h1>
+      <p class="mt-3 max-w-prose text-night/75 sm:text-lg">Cari judul yang kamu mau, atau pilih aura dan biarkan grid menyaring tontonan yang cocok dengan suasana hatimu.</p>
+    </section>
+
+    <!-- Pencarian dan Genre -->
+    <section class="mt-8 space-y-6" aria-label="Pencarian dan aura" role="search">
+      <div>
+        <label for="search" class="mb-1 block font-semibold">Cari judul</label>
+        <input id="search" type="search" placeholder="Contoh: Naruto" autocomplete="off" class="field sm:max-w-md" />
+      </div>
+
+      <div>
+        <p id="aura-label" class="mb-2 font-semibold">Pilih Genre</p>
+        <div id="auras" class="flex flex-wrap gap-2 sm:gap-3" role="group" aria-labelledby="aura-label"></div>
+        <p id="aura-desc" class="mt-3 text-sm text-night/70"></p>
+      </div>
+    </section>
+
+    <!-- Hasil: loading, error, grid card -->
+    <section class="mt-10" aria-labelledby="judul-hasil" aria-live="polite">
+      <h2 id="judul-hasil" class="section-title">Daftar konten</h2>
+      <p id="count" class="mt-2 text-sm text-night/70"></p>
+
+      <div id="loading" class="mt-8 flex items-center gap-3 text-night/75" role="status">
+        <span class="h-6 w-6 animate-spin rounded-full border-4 border-night/20 border-t-iris" aria-hidden="true"></span>
+        <p>Memuat daftar konten...</p>
+      </div>
+
+      <div id="error" class="mt-8 hidden max-w-xl rounded-2xl border-2 border-flip bg-white p-5 sm:p-6" role="alert">
+        <p class="font-display text-xl font-semibold">Data gagal dimuat</p>
+        <p id="error-msg" class="mt-2 text-night/75"></p>
+        <button id="retry" type="button" class="btn btn-primary mt-4">Coba lagi</button>
+      </div>
+
+      <p id="empty" class="mt-8 hidden text-night/75">Tidak ada judul yang cocok. Coba kata kunci atau aura lain.</p>
+
+      <ul id="grid" class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5"></ul>    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-night text-paper">
+    <div class="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-5">
+      <p class="font-display text-xl font-extrabold">Flip<span class="text-flip">Play</span></p>
+      <p class="text-sm text-paper/60">Data dari FlipPlay API. &copy; 2026 FlipPlay.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

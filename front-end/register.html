@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlipPlay | Daftar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+<body>
+  <header id="navbar" class="sticky top-0 z-50 border-b border-night/10 bg-paper/90 backdrop-blur"></header>
+
+  <main class="mx-auto max-w-md px-4 py-10 sm:px-5">
+    <h1 class="font-display text-3xl font-extrabold tracking-tight">Daftar</h1>
+    <div id="flash" role="alert"></div>
+
+    <form id="form" method="post" class="mt-6 space-y-4" novalidate>
+      <div>
+        <label for="name" class="mb-1 block font-semibold">Nama</label>
+        <input id="name" name="name" type="text" autocomplete="name" class="field" />
+        <p data-error="name" class="err"></p>
+      </div>
+      <div>
+        <label for="email" class="mb-1 block font-semibold">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" class="field" />
+        <p data-error="email" class="err"></p>
+      </div>
+      <div>
+        <label for="password" class="mb-1 block font-semibold">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" class="field" />
+        <p data-error="password" class="err"></p>
+      </div>
+      <div>
+        <label for="password_confirmation" class="mb-1 block font-semibold">Konfirmasi password</label>
+        <input id="password_confirmation" name="password_confirmation" type="password" autocomplete="new-password" class="field" />
+      </div>
+      <button type="submit" class="btn btn-primary w-full">Daftar</button>
+    </form>
+
+    <p class="mt-6 text-sm text-night/70">Sudah punya akun? <a href="./login.html" class="font-semibold text-iris underline">Masuk</a></p>
+  </main>
+
+  <script type="module" src="./js/register.js"></script>
+</body>
+</html>

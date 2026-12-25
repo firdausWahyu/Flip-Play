@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Pastikan class di HTML dan di template literal JS ikut dibuat */
+@source "../index.html";
+@source "../vibe-grid.html";
+@source "../login.html";
+@source "../register.html";
+@source "../studio.html";
+@source "../collection.html";
+@source "../js";
+
+/* Design tokens FlipPlay */
+@theme {
+  --color-night: #1b1a2e;
+  --color-paper: #f4f1ff;
+  --color-flip: #ff4f6d;
+  --color-iris: #5b4ae8;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    @apply motion-safe:scroll-smooth;
+  }
+  body {
+    @apply bg-paper font-sans text-night antialiased;
+  }
+}
+
+/* Komponen yang dipakai berulang */
+@layer components {
+  .btn {
+    @apply inline-block rounded-full px-7 py-3 text-center font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-iris disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-flip text-night hover:brightness-110;
+  }
+  .btn-dark {
+    @apply bg-night text-paper hover:bg-iris;
+  }
+  .btn-outline {
+    @apply border-2 border-night hover:bg-night hover:text-paper;
+  }
+  .field {
+    @apply w-full rounded-xl border-2 border-night/20 bg-paper px-4 py-3 focus:border-iris focus:outline-none;
+  }
+  .err {
+    @apply mt-1 text-sm font-medium text-red-700;
+  }
+  .section-title {
+    @apply max-w-2xl font-display text-3xl font-extrabold tracking-tight sm:text-4xl;
+  }
+}

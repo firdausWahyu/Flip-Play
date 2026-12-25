@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlipPlay | Tonton dan baca dalam satu aplikasi</title>
+  <meta name="description" content="FlipPlay menggabungkan streaming anime dan drama dengan bacaan manga dan light novel dalam satu aplikasi web." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/output.css" />
+  <script type="module" src="./js/nav.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="sticky top-0 z-50 border-b border-night/10 bg-paper/90 backdrop-blur"></header>
+
+  <main>
+    <!-- HERO -->
+    <section id="beranda" class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 md:py-20 lg:grid-cols-2" aria-labelledby="judul-hero">
+      <div>
+        <h1 id="judul-hero" class="font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
+          Tonton ceritanya. Lanjut baca di bab berikutnya.
+        </h1>
+        <p class="mt-6 max-w-prose text-lg text-night/75">
+          FlipPlay menyatukan anime, drama, manga, dan light novel dalam satu aplikasi web. Selesai nonton episode terakhir, ceritanya langsung bisa kamu lanjutkan di halaman bacaan.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#kontak" class="btn btn-primary">Daftar akses awal</a>
+          <a href="#konten" class="btn btn-outline">Lihat isi FlipPlay</a>
+        </div>
+      </div>
+
+        <figure class="mx-auto w-full max-w-md">
+            <div class="flex aspect-4/3 w-full flex-col justify-between overflow-hidden rounded-3xl bg-night p-5 text-paper shadow-xl" role="img" aria-label="Contoh tampilan pemutar video FlipPlay">
+                <div class="flex-1 rounded-2xl bg-linear-to-br from-iris via-flip/70 to-night"></div>
+                <div class="mt-4">
+                <p class="font-display text-lg font-semibold">Langit di Atas Menara, Eps. 12</p>
+            <div class="mt-2 flex items-center gap-3">
+                    <span class="grid h-9 w-9 place-items-center rounded-full bg-flip text-night" aria-hidden="true">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                    </span>
+                    <div class="h-1.5 flex-1 rounded-full bg-paper/20"><div class="h-full w-2/3 rounded-full bg-flip"></div></div>
+                    <span class="text-sm text-paper/70">14:20</span>
+                </div>
+                </div>
+            </div>
+        </figure>
+
+    </section>
+
+    <!-- CONTENT SECTION -->
+    <section id="konten" class="bg-night py-16 text-paper md:py-24" aria-labelledby="judul-konten">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 id="judul-konten" class="section-title">Dua rak, satu akun</h2>
+        <p class="mt-4 max-w-prose text-paper/75">Pilih tontonan atau bacaan sesuai suasana. Riwayat dan daftar favoritmu tetap tersimpan di tempat yang sama.</p>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-2">
+
+          <article class="rounded-3xl bg-paper p-6 text-night sm:p-8" aria-labelledby="rak-tonton">
+            <h3 id="rak-tonton" class="font-display text-2xl font-extrabold">Tonton</h3>
+            <p class="mt-2 text-night/75">Streaming episode terbaru dengan subtitle Indonesia.</p>
+            <ul class="mt-6 grid grid-cols-2 gap-4">
+              <li>
+                <div class="aspect-3/4 rounded-2xl bg-linear-to-br from-iris to-flip" role="img" aria-label="Sampul contoh anime"></div>
+                <p class="mt-2 font-semibold">Anime</p>
+                <p class="text-sm text-night/70">Seri musiman dan klasik</p>
+              </li>
+              <li>
+                <div class="aspect-3/4 rounded-2xl bg-linear-to-br from-night to-iris" role="img" aria-label="Sampul contoh drama"></div>
+                <p class="mt-2 font-semibold">Drama</p>
+                <p class="text-sm text-night/70">Drama Asia, tayang rutin</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="rounded-3xl bg-paper p-6 text-night sm:p-8" aria-labelledby="rak-baca">
+            <h3 id="rak-baca" class="font-display text-2xl font-extrabold">Baca</h3>
+            <p class="mt-2 text-night/75">Bab baru muncul di rak bacamu tanpa perlu dicari lagi.</p>
+            <ul class="mt-6 grid grid-cols-2 gap-4">
+              <li>
+                <div class="aspect-3/4 rounded-2xl bg-linear-to-br from-flip to-iris" role="img" aria-label="Sampul contoh manga"></div>
+                <p class="mt-2 font-semibold">Manga</p>
+                <p class="text-sm text-night/70">Baca vertikal atau per halaman</p>
+              </li>
+              <li>
+                <div class="aspect-3/4 rounded-2xl bg-linear-to-br from-iris to-night" role="img" aria-label="Sampul contoh light novel"></div>
+                <p class="mt-2 font-semibold">Light novel</p>
+                <p class="text-sm text-night/70">Ukuran huruf bisa diatur</p>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FITUR -->
+    <section id="fitur" class="mx-auto max-w-6xl px-5 py-16 md:py-24" aria-labelledby="judul-fitur">
+      <h2 id="judul-fitur" class="section-title">Dibuat supaya ceritamu tidak terputus</h2>
+      <ul class="mt-10 grid gap-8 md:grid-cols-3">
+        <li class="border-t-4 border-flip pt-4">
+          <h3 class="font-display text-xl font-semibold">Lanjut tanpa mencari</h3>
+          <p class="mt-2 text-night/75">Progres nonton dan baca tersimpan otomatis, jadi kamu langsung kembali ke titik terakhir.</p>
+        </li>
+        <li class="border-t-4 border-iris pt-4">
+          <h3 class="font-display text-xl font-semibold">Satu aplikasi, semua format</h3>
+          <p class="mt-2 text-night/75">Tidak perlu pindah platform untuk membaca kelanjutan anime atau drama favoritmu.</p>
+        </li>
+        <li class="border-t-4 border-night pt-4">
+          <h3 class="font-display text-xl font-semibold">Rak pribadi</h3>
+          <p class="mt-2 text-night/75">Simpan judul yang ingin ditonton atau dibaca nanti dalam satu daftar.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="kontak" class="bg-white py-16 md:py-24" aria-labelledby="judul-kontak">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-2">
+        <div>
+          <h2 id="judul-kontak" class="section-title">Ingin jadi yang pertama mencoba?</h2>
+          <p class="mt-4 max-w-prose text-night/75">Isi nama dan email, lalu lanjutkan pendaftaran di halaman berikutnya.</p>
+        </div>
+
+        <!-- Form pendaftaran: nama dan email dikirim ke register.html lewat query string -->
+        <form action="./register.html" method="get" class="space-y-5" aria-label="Form pendaftaran FlipPlay">
+          <div>
+            <label for="name" class="mb-1 block font-semibold">Nama</label>
+            <input id="name" name="name" type="text" required autocomplete="name" class="field" />
+          </div>
+          <div>
+            <label for="email" class="mb-1 block font-semibold">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" class="field" />
+          </div>
+          <button type="submit" class="btn btn-primary w-full sm:w-auto">Daftar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-night text-paper">
+    <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 md:flex-row md:items-start md:justify-between">
+      <div>
+        <p class="font-display text-2xl font-extrabold">Flip<span class="text-flip">Play</span></p>
+        <p class="mt-2 max-w-xs text-paper/70">Streaming dan bacaan dalam satu aplikasi web.</p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        <ul class="space-y-2">
+          <li><a href="#konten" class="hover:text-flip">Konten</a></li>
+          <li><a href="#fitur" class="hover:text-flip">Fitur</a></li>
+          <li><a href="#kontak" class="hover:text-flip">Kontak</a></li>
+        </ul>
+      </nav>
+      <address class="text-paper/70 not-italic">
+        <p>halo@flipplay.example</p>
+        <p>Indonesia</p>
+      </address>
+    </div>
+    <p class="border-t border-paper/10 px-5 py-5 text-center text-sm text-paper/60">&copy; 2026 FlipPlay. Hak cipta dilindungi.</p>
+  </footer>
+
+</body>
+</html>

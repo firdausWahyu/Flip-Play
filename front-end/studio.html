@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlipPlay | Creator Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+<body>
+  <header id="navbar" class="sticky top-0 z-50 border-b border-night/10 bg-paper/90 backdrop-blur"></header>
+
+  <main class="mx-auto max-w-5xl px-4 py-10 sm:px-5">
+    <h1 class="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">Creator Studio</h1>
+    <div id="flash" role="alert"></div>
+
+    <div class="mt-6 grid gap-10 lg:grid-cols-5">
+      <section class="lg:col-span-2" aria-labelledby="form-title">
+        <h2 id="form-title" class="font-display text-xl font-extrabold">Tambah konten</h2>
+
+        <form id="form" class="mt-4 space-y-4" novalidate>
+          <div>
+            <label for="title" class="mb-1 block font-semibold">Judul</label>
+            <input id="title" name="title" type="text" class="field" />
+            <p data-error="title" class="err"></p>
+          </div>
+          <div>
+            <label for="type" class="mb-1 block font-semibold">Jenis</label>
+            <select id="type" name="type" class="field">
+              <option value="anime">Anime</option>
+              <option value="manga">Manga</option>
+              <option value="drama">Drama</option>
+              <option value="light_novel">Light novel</option>
+            </select>
+            <p data-error="type" class="err"></p>
+          </div>
+          <div>
+            <label for="genre" class="mb-1 block font-semibold">Genre</label>
+            <input id="genre" name="genre" type="text" class="field" />
+            <p data-error="genre" class="err"></p>
+          </div>
+          <div>
+            <label for="release_year" class="mb-1 block font-semibold">Tahun rilis</label>
+            <input id="release_year" name="release_year" type="number" class="field" />
+            <p data-error="release_year" class="err"></p>
+          </div>
+          <div>
+            <label for="description" class="mb-1 block font-semibold">Deskripsi</label>
+            <textarea id="description" name="description" rows="3" class="field"></textarea>
+            <p data-error="description" class="err"></p>
+          </div>
+          <div>
+            <label for="thumbnail" class="mb-1 block font-semibold">Cover (jpg, png, webp, maks. 2 MB)</label>
+            <input id="thumbnail" name="thumbnail" type="file" accept="image/*" class="field" />
+            <p data-error="thumbnail" class="err"></p>
+          </div>
+
+          <div class="flex gap-3">
+            <button type="submit" class="btn btn-primary">Simpan</button>
+            <button id="cancel" type="button" class="btn btn-outline hidden">Batal</button>
+          </div>
+        </form>
+
+        <figure id="preview" class="mt-6 hidden">
+          <img alt="Pratinjau cover yang diunggah" class="max-h-56 rounded-xl" />
+          <figcaption class="mt-2 break-all text-sm">URL: <a href="#" target="_blank" rel="noopener" class="text-iris underline"></a></figcaption>
+        </figure>
+      </section>
+
+      <section class="lg:col-span-3" aria-labelledby="judul-daftar">
+        <h2 id="judul-daftar" class="font-display text-xl font-extrabold">Daftar konten</h2>
+        <p id="status" role="status" class="mt-2 text-night/70"></p>
+        <div class="mt-2 overflow-x-auto">
+          <table class="w-full text-left">
+            <thead class="text-sm text-night/70">
+              <tr><th class="pb-2">Judul</th><th class="pb-2">Jenis</th><th class="pb-2">Cover</th><th class="pb-2"><span class="sr-only">Aksi</span></th></tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./js/studio.js"></script>
+</body>
+</html>
